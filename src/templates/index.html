@@ -117,19 +117,6 @@
         <p id="empty" class="empty" hidden>{{ 'No saved salons yet. Tap the heart on a salon to save it.' if saved_view else 'No listings match your search yet. Try another service.' }}</p>
     </main>
 
-    {% if not saved_view %}
-    <section class="home-guide" aria-labelledby="home-guide-title">
-        <h2 id="home-guide-title">A simpler way to plan your visit</h2>
-        <p>Trimzee brings service details, starting prices, and appointment information together so you can choose a local salon with confidence. Search by business or service, compare the options shown, and open a listing to review its services, hours, and available times.</p>
-        <h3>Choose a service and time</h3>
-        <p>On a listing, select one or more services and choose an open time that suits you. Add your phone number and send the request. The salon must accept it before the appointment is confirmed; you can check its status later in My bookings.</p>
-        <h3>Know what to expect</h3>
-        <p>Each request includes a visit code. Show it when you arrive so the owner can complete the booking. Unless online payment is offered at checkout, payment for the service is made directly to the salon. Prices, hours, and service details are supplied by each business, so contact the owner if you need to confirm something before visiting.</p>
-        <h3>Use location only when you want to</h3>
-        <p>Browsing does not require location access. Tap the pin beside search to share your device location and sort participating businesses by distance. If you skip that step, you can still explore the listings and open their details. Location access is also needed to place a booking, so the app can check that the selected business is within the booking area.</p>
-    </section>
-    {% endif %}
-
     <div class="chat">
         <section class="chat-panel" id="chatPanel" hidden aria-label="Trimzee assistant">
             <div class="chat-head"><div><strong>Trimzee AI</strong><small>Ask about salons, prices &amp; booking</small></div>
