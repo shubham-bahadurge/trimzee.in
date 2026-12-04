@@ -424,22 +424,6 @@ h1 { font-size: 1.7rem; font-weight: 800; }
 .gender-opts label:has(input:checked) { border-color: var(--ink); background: var(--ink); color: #fff; }
 .gender-opts input { accent-color: #fff; }
 
-.nearby-map-section { position: relative; z-index: 1; max-width: 850px; margin: 0 auto 18px; }
-.nearby-map-section h3 { margin: 0 0 10px; font-size: 1rem; }
-.nearby-map-wrap { position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); }
-.nearby-map { width: 100%; height: 340px; }
-.nearby-map-message { position: absolute; z-index: 500; top: 50%; left: 50%; width: min(90%, 360px); transform: translate(-50%, -50%); padding: 12px 16px; border-radius: 12px; background: var(--paper); color: var(--ink); font-weight: 700; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,.14); }
-.nearby-map-message[hidden] { display: none; }
-.nearby-map .leaflet-popup-content p { margin: 6px 0; }
-.nearby-map .leaflet-popup-content a { color: var(--ink); font-weight: 700; }
-.nearby-map-legend { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 9px; color: var(--muted); font-size: .82rem; }
-.nearby-map-legend span { display: inline-flex; align-items: center; gap: 5px; }
-.map-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
-.map-dot.you { background: #2563eb; }
-.map-dot.available { background: #15803d; }
-.map-dot.busy { background: #d97706; }
-.map-dot.full { background: #dc2626; }
-.map-dot.closed { background: #64748b; }
 .home .chat { bottom: 88px; }
 .save-salon { width: 34px; height: 34px; display: grid; place-items: center; flex: none; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--paper); color: var(--muted); cursor: pointer; }
 .save-salon svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -447,7 +431,6 @@ h1 { font-size: 1.7rem; font-weight: 800; }
 .save-salon[aria-pressed="true"] svg { fill: currentColor; }
 .save-salon:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .salon-card-actions { display: flex; align-items: center; gap: 6px; }
-.home[data-saved-view="true"] .nearby-map-section { display: none; }
 
 @media (min-width: 700px) { .tiles { grid-template-columns: repeat(4, 1fr); } .hero-tag h1 { font-size: 2.8rem; } }
 @media (max-width: 520px) { .svc-grid { grid-template-columns: 1fr 1fr; } .review-form { grid-template-columns: 1fr; } }

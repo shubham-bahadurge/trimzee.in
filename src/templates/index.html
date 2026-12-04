@@ -55,25 +55,7 @@
             <label for="search" class="sr-only">Search {{ 'parlours' if my_gender == 'female' else 'salons' }} or services</label>
             <input id="search" type="search" placeholder="Search {{ 'parlours' if my_gender == 'female' else 'salons' }} or services" aria-label="Search">
         </div>
-        <p class="muted status-line" id="locStatus" aria-live="polite">{{ 'Saved salons on this device' if saved_view else '📍 Tap the pin to sort nearby options by distance.' }}</p>
-
         <h2 class="section-title">{{ 'Saved salons' if saved_view else 'Options near you' }}</h2>
-        {% if not saved_view %}
-        <section class="nearby-map-section" aria-labelledby="nearbyMapTitle">
-            <h3 id="nearbyMapTitle">Availability map</h3>
-            <div class="nearby-map-wrap">
-                <div id="nearbyMap" class="nearby-map" aria-label="Availability map"></div>
-                <p id="mapMessage" class="nearby-map-message" aria-live="polite">Tap the pin to load the map and see nearby availability.</p>
-            </div>
-            <div class="nearby-map-legend" aria-label="Salon availability">
-                <span><i class="map-dot you"></i>Your location</span>
-                <span><i class="map-dot available"></i>Available</span>
-                <span><i class="map-dot busy"></i>Busy</span>
-                <span><i class="map-dot full"></i>Fully booked</span>
-                <span><i class="map-dot closed"></i>Closed</span>
-            </div>
-        </section>
-        {% endif %}
         <div class="grid salon-list-grid" id="grid">
             {% for s in salons %}
             <article class="card salon-list-card"
